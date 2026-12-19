@@ -1,0 +1,125 @@
+{
+  "app": "ziju",
+  "name": "字句",
+  "version": 2,
+  "exportedAt": "2026-12-18T04:00:00.000Z",
+  "settings": {
+    "template": "classic",
+    "theme": "paper",
+    "font": "serif",
+    "size": "md",
+    "align": "auto"
+  },
+  "pieces": [
+    {
+      "id": "sample-evening",
+      "title": "傍晚",
+      "body": "风把晾在阳台上的白衬衫吹成一面向晚的帆。\n我站在厨房里剥橘子，忽然觉得，日子也有一点甜。",
+      "source": "",
+      "category": "prose",
+      "template": "classic",
+      "theme": "paper",
+      "font": "serif",
+      "size": "md",
+      "align": "auto",
+      "export": {
+        "datePos": "left",
+        "showTitle": true,
+        "showSource": true,
+        "showDate": true,
+        "showCount": true,
+        "showBrand": true
+      },
+      "createdAt": 1797592200000,
+      "updatedAt": 1797592200000
+    },
+    {
+      "id": "sample-untitled",
+      "title": "",
+      "body": "山是山，水是水。\n此刻只想把这句话，慢慢写完。",
+      "source": "佚名",
+      "category": "sayings",
+      "template": "center",
+      "theme": "celadon",
+      "font": "kai",
+      "size": "lg",
+      "align": "auto",
+      "export": {
+        "datePos": "right",
+        "showTitle": true,
+        "showSource": true,
+        "showDate": true,
+        "showCount": true,
+        "showBrand": true
+      },
+      "createdAt": 1797345600000,
+      "updatedAt": 1797345600000
+    },
+    {
+      "id": "sample-night",
+      "title": "夜航",
+      "body": "凌晨两点，城市只剩下路灯在值班。\n我把没说完的话，折成一艘纸船，放在枕边。",
+      "source": "",
+      "category": "movie",
+      "template": "letter",
+      "theme": "ink",
+      "font": "fangsong",
+      "size": "md",
+      "align": "auto",
+      "export": {
+        "datePos": "left",
+        "showTitle": true,
+        "showSource": true,
+        "showDate": true,
+        "showCount": true,
+        "showBrand": true
+      },
+      "createdAt": 1796925780000,
+      "updatedAt": 1796925780000
+    },
+    {
+      "id": "sample-future",
+      "title": "给未来的自己",
+      "body": "别急着成为谁。先把今天过完，把碗洗好，把灯关掉，然后好好睡一觉。",
+      "source": "写给一年后",
+      "category": "prose",
+      "template": "calendar",
+      "theme": "dusk",
+      "font": "serif",
+      "size": "sm",
+      "align": "auto",
+      "export": {
+        "datePos": "left",
+        "showTitle": true,
+        "showSource": true,
+        "showDate": true,
+        "showCount": true,
+        "showBrand": true
+      },
+      "createdAt": 1796051520000,
+      "updatedAt": 1796051520000
+    },
+    {
+      "id": "sample-one",
+      "title": "",
+      "body": "喜欢是棋逢对手，爱是心甘情愿。",
+      "source": "网络",
+      "category": "sayings",
+      "template": "quote",
+      "theme": "paper",
+      "font": "sans",
+      "size": "md",
+      "align": "auto",
+      "export": {
+        "datePos": "left",
+        "showTitle": true,
+        "showSource": true,
+        "showDate": true,
+        "showCount": true,
+        "showBrand": true
+      },
+      "createdAt": 1795133100000,
+      "updatedAt": 1795133100000
+    }
+  ]
+}

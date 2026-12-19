@@ -1,0 +1,27 @@
+{
+  "name": "ziju",
+  "version": "1.5.0",
+  "private": true,
+  "description": "字句 · 只写给自己看的极简写作本（PWA + Capacitor Android）",
+  "scripts": {
+    "icons": "python tools/make_icons.py",
+    "android:assets": "python tools/make_android_assets.py",
+    "serve": "python -m http.server 8777 --bind 127.0.0.1 --directory web",
+    "test": "node tests/e2e.mjs",
+    "android:add": "cap add android",
+    "sync": "cap sync android",
+    "android": "cap open android",
+    "apk": "cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/clipboard": "^7.0.0",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/filesystem": "^7.1.9"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "playwright-core": "^1.50.0"
+  }
+}
